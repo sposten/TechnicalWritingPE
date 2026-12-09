@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="375" viewBox="0 0 720 375" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .xs { font-size: 9.2px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="375" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">Topic-Bullet Slide vs. Assertion-Evidence Slide (Michael Alley)</text>
+  <text x="24" y="48" class="subtitle">Audiences cannot read a wall of bullets and listen to you at the same time — state the claim and show visual proof.</text>
+  <rect x="24" y="68" width="324" height="210" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <rect x="24" y="68" width="324" height="30" rx="6" fill="#fef2f2"/>
+  <text x="36" y="88" class="lbl" fill="#dc2626">AVOID: Topic Title + 7-Bullet Teleprompter</text>
+  <text x="38" y="118" class="sub" fill="#0f172a">Benchmark Results</text>
+  <text x="38" y="136" class="xs" text-anchor="start" fill="#475569">- We tested four storage engines on a 2 vCPU VM</text>
+  <text x="38" y="154" class="xs" text-anchor="start" fill="#475569">- Flat JSON had heavy write amplification issues</text>
+  <text x="38" y="172" class="xs" text-anchor="start" fill="#475569">- BoltDB had single-writer lock contention at load</text>
+  <text x="38" y="190" class="xs" text-anchor="start" fill="#475569">- BadgerDB used 68 MB RAM and spiked to 11.2 ms</text>
+  <text x="38" y="208" class="xs" text-anchor="start" fill="#475569">- Redis v1.4 averaged 8.9 ms p99 and 118 MB RAM</text>
+  <text x="38" y="226" class="xs" text-anchor="start" fill="#475569">- SQLite WAL batched every 100 ms hit 3.8 ms p99</text>
+  <text x="38" y="244" class="xs" text-anchor="start" fill="#475569">- This stays safely under our 5 ms latency budget</text>
+  <rect x="24" y="290" width="324" height="64" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="36" y="308.0" class="xs" text-anchor="start" fill="#dc2626">Why it fails (72 words on screen):</text>
+  <text x="36" y="322.5" class="xs" text-anchor="start" fill="#dc2626">- Generic title ('Benchmark Results') says nothing.</text>
+  <text x="36" y="337.0" class="xs" text-anchor="start" fill="#dc2626">- Audience reads bullets and tunes out your voice.</text>
+  <rect x="372" y="68" width="324" height="210" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <rect x="372" y="68" width="324" height="30" rx="6" fill="#f0fdf4"/>
+  <text x="384" y="88" class="lbl" fill="#16a34a">USE: Full-Sentence Assertion + Visual Proof</text>
+  <text x="386" y="116.0" class="lbl" text-anchor="start" fill="#0f172a">Batched SQLite WAL cuts p99 overhead to 3.8 ms,</text>
+  <text x="386" y="130.5" class="lbl" text-anchor="start" fill="#0f172a">beating Redis and staying inside our 5 ms budget.</text>
+  <line x1="551.1" y1="142" x2="551.1" y2="250" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="554.1" y="260" class="xs" fill="#2563eb" font-weight="700">5 ms budget</text>
+  <text x="466" y="159" class="xs" text-anchor="end" fill="#475569" font-weight="400">BadgerDB</text>
+  <rect x="474" y="148" width="172.7" height="15" rx="3" fill="#64748b" opacity="0.55"/>
+  <text x="651.7" y="159" class="xs" fill="#475569" font-weight="400">11.2 ms</text>
+  <text x="466" y="184" class="xs" text-anchor="end" fill="#475569" font-weight="400">Redis v1.4</text>
+  <rect x="474" y="173" width="137.2" height="15" rx="3" fill="#64748b" opacity="0.55"/>
+  <text x="616.2" y="184" class="xs" fill="#475569" font-weight="400">8.9 ms</text>
+  <text x="466" y="209" class="xs" text-anchor="end" fill="#475569" font-weight="400">BoltDB</text>
+  <rect x="474" y="198" width="114.1" height="15" rx="3" fill="#64748b" opacity="0.55"/>
+  <text x="593.1" y="209" class="xs" fill="#475569" font-weight="400">7.4 ms</text>
+  <text x="466" y="234" class="xs" text-anchor="end" fill="#0f172a" font-weight="700">SQLite WAL</text>
+  <rect x="474" y="223" width="58.6" height="15" rx="3" fill="#16a34a" opacity="0.95"/>
+  <text x="503.3" y="234" class="xs" text-anchor="middle" style="fill:#ffffff;font-weight:700">3.8 ms</text>
+  <rect x="372" y="290" width="324" height="64" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="384" y="308.0" class="xs" text-anchor="start" fill="#16a34a">Why it works (22 words on screen):</text>
+  <text x="384" y="322.5" class="xs" text-anchor="start" fill="#16a34a">- Headline states the exact takeaway in one glance.</text>
+  <text x="384" y="337.0" class="xs" text-anchor="start" fill="#16a34a">- Highlighted green bar proves it; your voice adds context.</text>
+</svg>

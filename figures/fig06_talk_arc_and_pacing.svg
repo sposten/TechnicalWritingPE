@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="355" viewBox="0 0 720 355" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .xs { font-size: 9.2px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="355" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">Story Arc &amp; Pacing Map for a 12-Minute Technical Talk</text>
+  <text x="24" y="48" class="subtitle">Target ~1,250 spoken words (~9.6 min at 130 WPM) + 1 min live demo + 1.4 min pauses = calm 12-minute finish.</text>
+  <line x1="44" y1="255" x2="684" y2="255" stroke="#475569" stroke-width="1.6"/>
+  <line x1="44.0" y1="251" x2="44.0" y2="260" stroke="#475569" stroke-width="1.2"/>
+  <text x="44.0" y="274" class="xs" text-anchor="middle">0 min</text>
+  <line x1="150.7" y1="251" x2="150.7" y2="260" stroke="#475569" stroke-width="1.2"/>
+  <text x="150.7" y="274" class="xs" text-anchor="middle">2 min</text>
+  <line x1="257.3" y1="251" x2="257.3" y2="260" stroke="#475569" stroke-width="1.2"/>
+  <text x="257.3" y="274" class="xs" text-anchor="middle">4 min</text>
+  <line x1="364.0" y1="251" x2="364.0" y2="260" stroke="#475569" stroke-width="1.2"/>
+  <text x="364.0" y="274" class="xs" text-anchor="middle">6 min</text>
+  <line x1="470.7" y1="251" x2="470.7" y2="260" stroke="#475569" stroke-width="1.2"/>
+  <text x="470.7" y="274" class="xs" text-anchor="middle">8 min</text>
+  <line x1="577.3" y1="251" x2="577.3" y2="260" stroke="#475569" stroke-width="1.2"/>
+  <text x="577.3" y="274" class="xs" text-anchor="middle">10 min</text>
+  <line x1="684.0" y1="251" x2="684.0" y2="260" stroke="#475569" stroke-width="1.2"/>
+  <text x="684.0" y="274" class="xs" text-anchor="middle">12 min</text>
+  <rect x="46.0" y="70" width="92.0" height="181" rx="4" fill="#eff6ff" opacity="0.65"/>
+  <rect x="142.0" y="70" width="102.7" height="181" rx="4" fill="#fffbeb" opacity="0.65"/>
+  <rect x="248.7" y="70" width="188.0" height="181" rx="4" fill="#eff6ff" opacity="0.65"/>
+  <rect x="440.7" y="70" width="113.3" height="181" rx="4" fill="#f0fdf4" opacity="0.65"/>
+  <rect x="558.0" y="70" width="124.0" height="181" rx="4" fill="#fef2f2" opacity="0.65"/>
+  <path d="M 44.0,195 L 92.0,120 L 193.3,134 L 342.7,100 L 497.3,82 L 620.0,114 L 684.0,102" fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="92.0" cy="120" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.8"/>
+  <rect x="48.0" y="192" width="88.0" height="44" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="92.0" y="209" class="lbl" text-anchor="middle" fill="#2563eb">1. Hook</text>
+  <text x="92.0" y="225" class="xs" text-anchor="middle">Story + Aim</text>
+  <circle cx="193.3" cy="134" r="5.5" fill="#d97706" stroke="#ffffff" stroke-width="1.8"/>
+  <rect x="144.0" y="158" width="98.7" height="44" rx="5" fill="#ffffff" stroke="#d97706" stroke-width="1.2"/>
+  <text x="193.3" y="175" class="lbl" text-anchor="middle" fill="#d97706">2. Stakes</text>
+  <text x="193.3" y="191" class="xs" text-anchor="middle">74% Redis Pain</text>
+  <circle cx="342.7" cy="100" r="5.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.8"/>
+  <rect x="250.7" y="192" width="184.0" height="44" rx="5" fill="#ffffff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="342.7" y="209" class="lbl" text-anchor="middle" fill="#2563eb">3. Proof</text>
+  <text x="342.7" y="225" class="xs" text-anchor="middle">Benchmarks + Soak</text>
+  <circle cx="497.3" cy="82" r="5.5" fill="#16a34a" stroke="#ffffff" stroke-width="1.8"/>
+  <rect x="442.7" y="158" width="109.3" height="44" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="497.3" y="175" class="lbl" text-anchor="middle" fill="#16a34a">4. Live Demo</text>
+  <text x="497.3" y="191" class="xs" text-anchor="middle">60s Terminal</text>
+  <circle cx="620.0" cy="114" r="5.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.8"/>
+  <rect x="560.0" y="192" width="120.0" height="44" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="620.0" y="209" class="lbl" text-anchor="middle" fill="#dc2626">5. Close &amp; Ask</text>
+  <text x="620.0" y="225" class="xs" text-anchor="middle">Risks + Decision</text>
+  <rect x="24" y="294" width="672" height="44" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="360" y="312.0" class="xs" text-anchor="middle" fill="#0f172a">Pacing Rule: Never script 12 full minutes of words for a 12-minute slot.</text>
+  <text x="360" y="326.5" class="xs" text-anchor="middle" fill="#0f172a">Leave 15-20% buffer for audience chart-reading beats, live-demo lag, and a clean Q&amp;A handoff.</text>
+</svg>

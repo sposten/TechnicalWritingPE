@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="405" viewBox="0 0 720 405" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .xs { font-size: 9.2px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="405" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">The Audience Altitude Matrix: Tailoring One Launch to Three Rooms</text>
+  <text x="24" y="48" class="subtitle">Same PulseCheck v2.0 facts — completely different framing, evidence depth, and call to action.</text>
+  <rect x="24" y="68" width="672" height="92" rx="7" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <rect x="24" y="68" width="672" height="25" rx="7" fill="#dc2626"/>
+  <rect x="24" y="88" width="672" height="5" fill="#dc2626"/>
+  <text x="36" y="85" class="hdr">30,000 ft · Executives &amp; Stakeholders</text>
+  <text x="684" y="85" class="hdr" text-anchor="end" opacity="0.92">Format: 5-min pitch or 150-word BLUF email</text>
+  <text x="36" y="112.0" class="body" text-anchor="start" fill="#0f172a">Core Question: 'What is the business impact, risk, and decision I owe you?'</text>
+  <text x="36" y="129.5" class="body" text-anchor="start" fill="#0f172a">Lead With: 45 min -&gt; 60 s setup, 75% RAM savings, Dec 17 vs. Jan 4 launch.</text>
+  <text x="36" y="147.0" class="body" text-anchor="start" fill="#0f172a">Leave Out: SQLite PRAGMA flags, goroutine channels, table indexes.</text>
+  <rect x="24" y="174" width="672" height="92" rx="7" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="24" y="174" width="672" height="25" rx="7" fill="#2563eb"/>
+  <rect x="24" y="194" width="672" height="5" fill="#2563eb"/>
+  <text x="36" y="191" class="hdr">10,000 ft · Engineering Leads &amp; Reviewers</text>
+  <text x="684" y="191" class="hdr" text-anchor="end" opacity="0.92">Format: 12-20 min Assertion-Evidence review + ADR</text>
+  <text x="36" y="218.0" class="body" text-anchor="start" fill="#0f172a">Core Question: 'Did you test alternatives, edge cases, and failure modes?'</text>
+  <text x="36" y="235.5" class="body" text-anchor="start" fill="#0f172a">Lead With: 4-engine benchmark (3.8 ms p99), 72-hr soak, SIGKILL safety, 90-day v1.4.</text>
+  <text x="36" y="253.0" class="body" text-anchor="start" fill="#0f172a">Leave Out: Every minor CLI flag description or basic install instructions.</text>
+  <rect x="24" y="280" width="672" height="92" rx="7" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="24" y="280" width="672" height="25" rx="7" fill="#16a34a"/>
+  <rect x="24" y="300" width="672" height="5" fill="#16a34a"/>
+  <text x="36" y="297" class="hdr">Ground Level · Builders &amp; Operators</text>
+  <text x="684" y="297" class="hdr" text-anchor="end" opacity="0.92">Format: 60-sec README Quickstart + Diataxis docs + 45-min workshop</text>
+  <text x="36" y="324.0" class="body" text-anchor="start" fill="#0f172a">Core Question: 'What exact command do I paste right now, and how do I debug errors?'</text>
+  <text x="36" y="341.5" class="body" text-anchor="start" fill="#0f172a">Lead With: Copy-paste install, starter YAML table, fail-fast error messages, runbook.</text>
+  <text x="36" y="359.0" class="body" text-anchor="start" fill="#0f172a">Leave Out: Q1 budget forecasts or organizational history from two years ago.</text>
+  <text x="360" y="392" class="xs" text-anchor="middle" fill="#475569">Rule of Thumb: Changing your audience means changing the altitude — never paste the same 28 slides into all three rooms.</text>
+</svg>

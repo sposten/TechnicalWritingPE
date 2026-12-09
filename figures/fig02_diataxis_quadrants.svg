@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .xs { font-size: 9.2px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="420" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">The Diataxis Documentation Framework (Daniele Procida)</text>
+  <text x="24" y="48" class="subtitle">Keep each doc page inside one quadrant — mixing tutorials, recipes, specs, and theory confuses every reader.</text>
+  <text x="235" y="74" class="sub" text-anchor="middle" fill="#2563eb">LEARNING (Acquisition / Study)</text>
+  <text x="535" y="74" class="sub" text-anchor="middle" fill="#16a34a">WORKING (Application / On the Job)</text>
+  <text x="26" y="165" class="sub" text-anchor="middle" fill="#d97706" transform="rotate(-90 26 165)">DOING (Practical Action)</text>
+  <text x="26" y="325" class="sub" text-anchor="middle" fill="#475569" transform="rotate(-90 26 325)">KNOWING (Cognition)</text>
+  <line x1="385" y1="84" x2="385" y2="394" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="56" y1="240" x2="696" y2="240" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <rect x="66" y="88" width="306" height="140" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="66" y="88" width="306" height="24" rx="6" fill="#2563eb"/>
+  <rect x="66" y="107" width="306" height="5" fill="#2563eb"/>
+  <text x="76" y="104" class="hdr">1. TUTORIALS (Learning + Doing)</text>
+  <text x="76" y="128.0" class="body" text-anchor="start">Goal: Build confidence via a guided lesson.</text>
+  <text x="76" y="147.5" class="body" text-anchor="start">Reader: Beginner taking a safe first walk.</text>
+  <text x="76" y="167.0" class="body" text-anchor="start">Tone: Encouraging, repeatable, zero detours.</text>
+  <text x="76" y="186.5" class="body" text-anchor="start">Avoid: Explaining every flag or edge case.</text>
+  <text x="76" y="206.0" class="body" text-anchor="start">Example: 'Your First PulseCheck Monitor in 10 Mins'</text>
+  <rect x="398" y="88" width="294" height="140" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <rect x="398" y="88" width="294" height="24" rx="6" fill="#16a34a"/>
+  <rect x="398" y="107" width="294" height="5" fill="#16a34a"/>
+  <text x="408" y="104" class="hdr">2. HOW-TO GUIDES (Working + Doing)</text>
+  <text x="408" y="128.0" class="body" text-anchor="start">Goal: Solve one specific real-world problem.</text>
+  <text x="408" y="147.5" class="body" text-anchor="start">Reader: Practitioner who already knows basics.</text>
+  <text x="408" y="167.0" class="body" text-anchor="start">Tone: Direct, task-focused recipe steps.</text>
+  <text x="408" y="186.5" class="body" text-anchor="start">Avoid: Teaching fundamentals from scratch.</text>
+  <text x="408" y="206.0" class="body" text-anchor="start">Example: 'How to Enable Multi-Region Redis HA'</text>
+  <rect x="66" y="252" width="306" height="140" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <rect x="66" y="252" width="306" height="24" rx="6" fill="#d97706"/>
+  <rect x="66" y="271" width="306" height="5" fill="#d97706"/>
+  <text x="76" y="268" class="hdr">4. EXPLANATION (Learning + Knowing)</text>
+  <text x="76" y="292.0" class="body" text-anchor="start">Goal: Deepen understanding of 'why' and tradeoffs.</text>
+  <text x="76" y="311.5" class="body" text-anchor="start">Reader: Engineer studying architecture away from</text>
+  <text x="76" y="331.0" class="body" text-anchor="start">        an urgent outage or setup step.</text>
+  <text x="76" y="350.5" class="body" text-anchor="start">Tone: Reflective, conceptual, connects ideas.</text>
+  <text x="76" y="370.0" class="body" text-anchor="start">Example: 'ADR-004: Why SQLite WAL Beat Redis'</text>
+  <rect x="398" y="252" width="294" height="140" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <rect x="398" y="252" width="294" height="24" rx="6" fill="#475569"/>
+  <rect x="398" y="271" width="294" height="5" fill="#475569"/>
+  <text x="408" y="268" class="hdr">3. REFERENCE (Working + Knowing)</text>
+  <text x="408" y="292.0" class="body" text-anchor="start">Goal: Provide accurate, complete lookup facts.</text>
+  <text x="408" y="311.5" class="body" text-anchor="start">Reader: Builder checking exact syntax mid-task.</text>
+  <text x="408" y="331.0" class="body" text-anchor="start">Tone: Neutral, dry, mirrors product structure.</text>
+  <text x="408" y="350.5" class="body" text-anchor="start">Avoid: Opinions, long narratives, hidden flags.</text>
+  <text x="408" y="370.0" class="body" text-anchor="start">Example: 'CLI Flags, Exit Codes &amp; OpenAPI Spec'</text>
+</svg>

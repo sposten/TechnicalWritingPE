@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .xs { font-size: 9.2px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="390" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">Chronological "Mystery Novel" vs. BLUF (Inverted Pyramid)</text>
+  <text x="24" y="48" class="subtitle">Busy readers drop off fast — put the conclusion, ask, and deadline where 100% of readers look first.</text>
+  <rect x="24" y="66" width="324" height="296" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <text x="38" y="88" class="lbl" fill="#dc2626">Chronological Trap (Buries the Lead)</text>
+  <text x="38" y="104" class="xs">Written in the order you discovered the answer</text>
+  <rect x="97" y="122" width="178" height="48" rx="6" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.4"/>
+  <text x="186" y="142" class="lbl" text-anchor="middle">1. History &amp; Backstory</text>
+  <text x="186" y="158" class="xs" text-anchor="middle">Paragraphs 1-2: how it started</text>
+  <rect x="69" y="184" width="234" height="48" rx="6" fill="#fecaca" stroke="#f87171" stroke-width="1.4"/>
+  <text x="186" y="204" class="lbl" text-anchor="middle">2. Benchmarks &amp; Dead Ends</text>
+  <text x="186" y="220" class="xs" text-anchor="middle">Paragraphs 3-4: every test you ran</text>
+  <rect x="40" y="246" width="292" height="48" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.4"/>
+  <text x="186" y="266" class="lbl" text-anchor="middle">3. Actual Decision &amp; Ask (Buried!)</text>
+  <text x="186" y="282" class="xs" text-anchor="middle">Last line: what you need by Friday</text>
+  <line x1="186" y1="170" x2="186" y2="182" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arrowRed)"/>
+  <line x1="186" y1="232" x2="186" y2="244" stroke="#dc2626" stroke-width="1.5" marker-end="url(#arrowRed)"/>
+  <rect x="38" y="308" width="296" height="40" rx="5" fill="#ffffff" stroke="#dc2626" stroke-width="1"/>
+  <text x="48" y="324.0" class="xs" text-anchor="start" fill="#dc2626">Result: Reader skims lines 1-3, misses the ask,</text>
+  <text x="48" y="337.5" class="xs" text-anchor="start" fill="#dc2626">and archives the email without replying.</text>
+  <rect x="372" y="66" width="324" height="296" rx="8" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.4"/>
+  <text x="386" y="88" class="lbl" fill="#16a34a">BLUF / Inverted Pyramid (Respects Time)</text>
+  <text x="386" y="104" class="xs">Written in the order the reader needs to act</text>
+  <rect x="388" y="122" width="292" height="48" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.4"/>
+  <text x="534" y="142" class="lbl" text-anchor="middle">1. Bottom Line + Ask + Deadline</text>
+  <text x="534" y="158" class="xs" text-anchor="middle">Top 3 lines: conclusion &amp; decision needed</text>
+  <rect x="416" y="184" width="236" height="48" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.4"/>
+  <text x="534" y="204" class="lbl" text-anchor="middle">2. Key Evidence &amp; Tradeoffs</text>
+  <text x="534" y="220" class="xs" text-anchor="middle">3 scannable bullets with core numbers</text>
+  <rect x="438" y="246" width="192" height="48" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+  <text x="534" y="266" class="lbl" text-anchor="middle">3. Background &amp; Links</text>
+  <text x="534" y="282" class="xs" text-anchor="middle">Optional depth for curious readers</text>
+  <line x1="534" y1="170" x2="534" y2="182" stroke="#16a34a" stroke-width="1.5" marker-end="url(#arrowGreen)"/>
+  <line x1="534" y1="232" x2="534" y2="244" stroke="#475569" stroke-width="1.5" marker-end="url(#arrowSlate)"/>
+  <rect x="386" y="308" width="296" height="40" rx="5" fill="#ffffff" stroke="#16a34a" stroke-width="1"/>
+  <text x="396" y="324.0" class="xs" text-anchor="start" fill="#16a34a">Result: Reader grasps the decision in 15 seconds</text>
+  <text x="396" y="337.5" class="xs" text-anchor="start" fill="#16a34a">and chooses how deeply to read the supporting proof.</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="445" viewBox="0 0 720 445" role="img" fill="#0f172a">
+  <defs>
+    <style>
+      text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .title { font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-size: 11px; fill: #475569; }
+      .sub { font-size: 11.5px; font-weight: 700; fill: #475569; }
+      .lbl { font-size: 11px; font-weight: 700; fill: #0f172a; }
+      .body { font-size: 10.5px; fill: #0f172a; }
+      .sm { font-size: 10px; fill: #475569; }
+      .xs { font-size: 9.2px; fill: #475569; }
+      .hdr { font-size: 10.5px; font-weight: 700; fill: #ffffff; }
+    </style>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d97706"/>
+    </marker>
+
+  </defs>
+  <rect width="720" height="445" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" rx="8"/>
+  <text x="24" y="30" class="title">Anatomy of a High-Conversion Technical README</text>
+  <text x="24" y="48" class="subtitle">Order every section by what a skeptical new developer asks in their first 60 seconds on your repo.</text>
+  <rect x="24" y="66" width="292" height="42" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="36" y="85" class="lbl" fill="#2563eb">1. Name + One-Sentence Pitch</text>
+  <rect x="36" y="92" width="170" height="5" rx="2" fill="#2563eb" opacity="0.25"/>
+  <line x1="316" y1="87" x2="338" y2="87" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="344" y="66" width="352" height="42" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="356" y="84" class="lbl">Reader asks: "What is this and why should I care?"</text>
+  <text x="356" y="100" class="xs">State the core job in &lt;= 20 plain words. Kill buzzwords.</text>
+  <rect x="24" y="118" width="292" height="42" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="36" y="137" class="lbl" fill="#2563eb">2. Hero Visual or 10-Sec Output</text>
+  <rect x="36" y="144" width="170" height="5" rx="2" fill="#2563eb" opacity="0.25"/>
+  <line x1="316" y1="139" x2="338" y2="139" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="344" y="118" width="352" height="42" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="356" y="136" class="lbl">Reader asks: "What does success actually look like?"</text>
+  <text x="356" y="152" class="xs">One crisp screenshot, terminal output, or architecture sketch.</text>
+  <rect x="24" y="170" width="292" height="52" rx="6" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="36" y="189" class="lbl" fill="#16a34a">3. 60-Second Copy-Paste Quickstart</text>
+  <rect x="36" y="196" width="170" height="5" rx="2" fill="#16a34a" opacity="0.25"/>
+  <rect x="36" y="205" width="235" height="5" rx="2" fill="#16a34a" opacity="0.16"/>
+  <line x1="316" y1="196" x2="338" y2="196" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="344" y="170" width="352" height="52" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="356" y="188" class="lbl">Reader asks: "Can I run it on a clean box right now?"</text>
+  <text x="356" y="204" class="xs">3-5 tested commands + exact expected output. Zero hand-waving.</text>
+  <rect x="24" y="232" width="292" height="48" rx="6" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+  <text x="36" y="251" class="lbl" fill="#d97706">4. Prerequisites &amp; Config Table</text>
+  <rect x="36" y="258" width="170" height="5" rx="2" fill="#d97706" opacity="0.25"/>
+  <rect x="36" y="267" width="235" height="5" rx="2" fill="#d97706" opacity="0.16"/>
+  <line x1="316" y1="256" x2="338" y2="256" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="344" y="232" width="352" height="48" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="356" y="250" class="lbl">Reader asks: "What runtime, env vars, or ports?"</text>
+  <text x="356" y="266" class="xs">List OS/runtime versions and the 4-6 settings 90% of users touch.</text>
+  <rect x="24" y="290" width="292" height="44" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="36" y="309" class="lbl" fill="#475569">5. Docs Map (Diataxis Links)</text>
+  <rect x="36" y="316" width="170" height="5" rx="2" fill="#475569" opacity="0.25"/>
+  <line x1="316" y1="312" x2="338" y2="312" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="344" y="290" width="352" height="44" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="356" y="308" class="lbl">Reader asks: "Where do I go deeper after Hello World?"</text>
+  <text x="356" y="324" class="xs">Link Tutorials, How-To, Reference, and ADRs instead of cramming.</text>
+  <rect x="24" y="344" width="292" height="48" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="36" y="363" class="lbl" fill="#475569">6. Troubleshooting + Contributing + License</text>
+  <rect x="36" y="370" width="170" height="5" rx="2" fill="#475569" opacity="0.25"/>
+  <rect x="36" y="379" width="235" height="5" rx="2" fill="#475569" opacity="0.16"/>
+  <line x1="316" y1="368" x2="338" y2="368" stroke="#475569" stroke-width="1.4" marker-end="url(#arrowSlate)"/>
+  <rect x="344" y="344" width="352" height="48" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="356" y="362" class="lbl">Reader asks: "What if it fails, and what's the license?"</text>
+  <text x="356" y="378" class="xs">Top 3 real error fixes, test command, and exact SPDX license.</text>
+  <rect x="24" y="406" width="672" height="28" rx="5" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.1"/>
+  <text x="360" y="424" class="body" text-anchor="middle" fill="#16a34a" font-weight="700">Golden Rule: Test your Quickstart inside a fresh container or temp folder before every release.</text>
+</svg>
