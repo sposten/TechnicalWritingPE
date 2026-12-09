@@ -114,10 +114,10 @@ Flip your draft upside down before hitting Send or Publish:
 
 #### Before & After: Flipping a Buried Engineering Update
 
-**Before (Chronological — 96 words, conclusion hidden at the very end):**
-> Yesterday afternoon we noticed elevated error rates on the checkout webhook worker right after the 2:15 PM deploy. Sam and I checked Datadog logs and initially suspected a TLS certificate issue with our payment partner, so we tested outbound connections from two staging nodes. Those succeeded, which led us to inspect the worker's connection pool metrics around 3:10 PM. We discovered that the new retry middleware kept idle sockets open indefinitely, exhausting the 256-connection cap under normal traffic. We rolled back to v4.8.2 at 3:40 PM, error rates returned to zero, and we are holding the v4.8.3 re-deploy until we ship a pool-timeout patch tomorrow morning.
+**Before (Chronological — 106 words, conclusion hidden at the very end):**
+> Yesterday afternoon we noticed elevated error rates on the checkout webhook worker right after the 2:15 PM deploy. Priya and I checked Datadog logs and initially suspected a TLS certificate issue with our payment partner, so we tested outbound connections from two staging nodes. Those succeeded, which led us to inspect the worker's connection pool metrics around 3:10 PM. We discovered that the new retry middleware kept idle sockets open indefinitely, exhausting the 256-connection cap under normal traffic. We rolled back to v4.8.2 at 3:40 PM, error rates returned to zero, and we are holding the v4.8.3 re-deploy until we ship a pool-timeout patch tomorrow morning.
 
-**After (BLUF — 68 words, status & next step in sentence one):**
+**After (BLUF — 72 words, status & next step in sentence one):**
 > **Status: Resolved.** Checkout webhook errors are back to 0% after we rolled back to `v4.8.2` at 3:40 PM. We will hold `v4.8.3` until tomorrow morning to include a connection-pool timeout fix.
 >
 > - **Impact:** Elevated webhook retries from 2:15 PM to 3:40 PM; zero dropped orders.
@@ -344,7 +344,7 @@ Choosing a documentation site generator used to be simple; by late 2026, one maj
 
 | Tool | Ecosystem | Current Status & Best Fit (December 2026) |
 |---|---|---|
-| **Zensical** | Rust + `mkdocs.yml` | Built by Martin Donath and the Material for MkDocs team; MIT-licensed, stable 0.1 line launched Nov 2026. Reads existing `mkdocs.yml` configs directly with blazing Rust builds. The clean forward path for MkDocs/Material users. |
+| **Zensical** | Rust + `mkdocs.yml` | Built by Martin Donath and the Material for MkDocs team; MIT-licensed, first released Nov 2025, 0.1 beta line Nov 2026. Reads existing `mkdocs.yml` configs directly with blazing Rust builds. The clean forward path for MkDocs/Material users. |
 | **Material for MkDocs** | Python (MkDocs 1.x) | In maintenance mode (former Insiders features unlocked for free; critical security/maintenance extended through May 5, 2027). Incompatible with MkDocs 2.0's breaking rewrite. Safe for existing sites today, but migrate new sites to Zensical or alternatives. |
 | **Astro Starlight** | JavaScript / Astro | Fast-growing, accessibility-first docs framework shipping near-zero client JS by default. Gorgeous Markdown/MDX ergonomics and built-in search. Excellent default for new web-oriented docs sites. |
 | **Docusaurus** | React / Node.js | Battle-tested enterprise standard maintained by Meta. Unbeatable when you need multi-versioned docs (`v1.4` vs. `v2.0` dropdowns) and rich custom React interactive components. |
@@ -600,12 +600,12 @@ Instant chat tools like Slack, Microsoft Teams, and Discord are brilliant for fa
 Never send a bare `"Hey"` or `"Got a minute?"` and then wait silently for the other person to type `"Sure, what's up?"` before asking your actual question. That forces two asynchronous round trips across time zones and spikes the recipient's anxiety (*"Am I in trouble? Did prod go down?"*).
 
 - **Avoid:**
-  > *10:02 AM:* Hey Sam!
+  > *10:02 AM:* Hey Dana!
   > *10:02 AM:* Quick question when you have a sec
 - **Use (one self-contained message):**
-  > *10:02 AM:* Hey Sam — quick non-urgent question whenever you're free today: on `pulsecheck v2.0`, should `pulsecheck init` overwrite an existing `pulsecheck.yaml` or exit with an error unless `--force` is passed? My instinct is fail safely unless `--force` is set. Thoughts?
+  > *10:02 AM:* Hey Dana — quick non-urgent question whenever you're free today: on `pulsecheck v2.0`, should `pulsecheck init` overwrite an existing `pulsecheck.yaml` or exit with an error unless `--force` is passed? My instinct is fail safely unless `--force` is set. Thoughts?
 
-Look how respectful that single message is: it names the urgency (*non-urgent*), states the exact question, offers a concrete default recommendation, and lets Sam answer `"Agreed, require --force"` in four seconds whenever he finishes his current task.
+Look how respectful that single message is: it names the urgency (*non-urgent*), states the exact question, offers a concrete default recommendation, and lets Dana answer `"Agreed, require --force"` in four seconds whenever they finish their current task.
 
 #### Threading, Cross-Timezone Hygiene, and Escalation
 
@@ -1515,7 +1515,7 @@ Thanks,
 
 ### Z
 
-- **Zensical:** A modern MIT-licensed Rust static documentation generator built by Martin Donath and the Material for MkDocs team (stable 0.1 line launched November 2026) that reads existing `mkdocs.yml` configurations directly.
+- **Zensical:** A modern MIT-licensed Rust static documentation generator built by Martin Donath and the Material for MkDocs team (first released November 2025; its 0.1 line entered beta in November 2026) that reads existing `mkdocs.yml` configurations directly.
 
 ---
 

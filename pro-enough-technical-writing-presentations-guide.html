@@ -726,11 +726,11 @@ JTBD     : Decide by Friday whether to ship v2.0 on Dec 17 or Jan 4
 <li><strong>Bottom layer (Background, Edge Cases &amp; Links):</strong> Put history, methodology, appendices, and deep-dive links at the end for readers who want to verify every bolt.</li>
 </ol>
 <h4 id="before-after-flipping-a-buried-engineering-update">Before &amp; After: Flipping a Buried Engineering Update</h4>
-<p><strong>Before (Chronological — 96 words, conclusion hidden at the very end):</strong></p>
+<p><strong>Before (Chronological — 106 words, conclusion hidden at the very end):</strong></p>
 <div class="quote">
-<p>Yesterday afternoon we noticed elevated error rates on the checkout webhook worker right after the 2:15 PM deploy. Sam and I checked Datadog logs and initially suspected a TLS certificate issue with our payment partner, so we tested outbound connections from two staging nodes. Those succeeded, which led us to inspect the worker's connection pool metrics around 3:10 PM. We discovered that the new retry middleware kept idle sockets open indefinitely, exhausting the 256-connection cap under normal traffic. We rolled back to v4.8.2 at 3:40 PM, error rates returned to zero, and we are holding the v4.8.3 re-deploy until we ship a pool-timeout patch tomorrow morning.</p>
+<p>Yesterday afternoon we noticed elevated error rates on the checkout webhook worker right after the 2:15 PM deploy. Priya and I checked Datadog logs and initially suspected a TLS certificate issue with our payment partner, so we tested outbound connections from two staging nodes. Those succeeded, which led us to inspect the worker's connection pool metrics around 3:10 PM. We discovered that the new retry middleware kept idle sockets open indefinitely, exhausting the 256-connection cap under normal traffic. We rolled back to v4.8.2 at 3:40 PM, error rates returned to zero, and we are holding the v4.8.3 re-deploy until we ship a pool-timeout patch tomorrow morning.</p>
 </div>
-<p><strong>After (BLUF — 68 words, status &amp; next step in sentence one):</strong></p>
+<p><strong>After (BLUF — 72 words, status &amp; next step in sentence one):</strong></p>
 <div class="quote">
 <p><strong>Status: Resolved.</strong> Checkout webhook errors are back to 0% after we rolled back to <code>v4.8.2</code> at 3:40 PM. We will hold <code>v4.8.3</code> until tomorrow morning to include a connection-pool timeout fix.</p>
 <ul>
@@ -979,7 +979,7 @@ Google.We = OFF
 <tr>
 <td><strong>Zensical</strong></td>
 <td>Rust + <code>mkdocs.yml</code></td>
-<td>Built by Martin Donath and the Material for MkDocs team; MIT-licensed, stable 0.1 line launched Nov 2026. Reads existing <code>mkdocs.yml</code> configs directly with blazing Rust builds. The clean forward path for MkDocs/Material users.</td>
+<td>Built by Martin Donath and the Material for MkDocs team; MIT-licensed, first released Nov 2025, 0.1 beta line Nov 2026. Reads existing <code>mkdocs.yml</code> configs directly with blazing Rust builds. The clean forward path for MkDocs/Material users.</td>
 </tr>
 <tr>
 <td><strong>Material for MkDocs</strong></td>
@@ -1199,16 +1199,16 @@ Google.We = OFF
 <p>Never send a bare <code>"Hey"</code> or <code>"Got a minute?"</code> and then wait silently for the other person to type <code>"Sure, what's up?"</code> before asking your actual question. That forces two asynchronous round trips across time zones and spikes the recipient's anxiety (<em>"Am I in trouble? Did prod go down?"</em>).</p>
 <ul>
 <li><strong>Avoid:</strong><blockquote>
-<p><em>10:02 AM:</em> Hey Sam!
+<p><em>10:02 AM:</em> Hey Dana!
 <em>10:02 AM:</em> Quick question when you have a sec</p>
 </blockquote>
 </li>
 <li><strong>Use (one self-contained message):</strong><blockquote>
-<p><em>10:02 AM:</em> Hey Sam — quick non-urgent question whenever you're free today: on <code>pulsecheck v2.0</code>, should <code>pulsecheck init</code> overwrite an existing <code>pulsecheck.yaml</code> or exit with an error unless <code>--force</code> is passed? My instinct is fail safely unless <code>--force</code> is set. Thoughts?</p>
+<p><em>10:02 AM:</em> Hey Dana — quick non-urgent question whenever you're free today: on <code>pulsecheck v2.0</code>, should <code>pulsecheck init</code> overwrite an existing <code>pulsecheck.yaml</code> or exit with an error unless <code>--force</code> is passed? My instinct is fail safely unless <code>--force</code> is set. Thoughts?</p>
 </blockquote>
 </li>
 </ul>
-<p>Look how respectful that single message is: it names the urgency (<em>non-urgent</em>), states the exact question, offers a concrete default recommendation, and lets Sam answer <code>"Agreed, require --force"</code> in four seconds whenever he finishes his current task.</p>
+<p>Look how respectful that single message is: it names the urgency (<em>non-urgent</em>), states the exact question, offers a concrete default recommendation, and lets Dana answer <code>"Agreed, require --force"</code> in four seconds whenever they finish their current task.</p>
 <h4 id="threading-cross-timezone-hygiene-and-escalation">Threading, Cross-Timezone Hygiene, and Escalation</h4>
 <ul>
 <li><strong>Reply in threads inside shared channels:</strong> Main channels are for announcements and new topics; back-and-forth debugging belongs inside the thread so 40 teammates do not drown in notifications.</li>
@@ -2289,7 +2289,7 @@ Thanks,
 </ul>
 <h3 id="z">Z</h3>
 <ul>
-<li><strong>Zensical:</strong> A modern MIT-licensed Rust static documentation generator built by Martin Donath and the Material for MkDocs team (stable 0.1 line launched November 2026) that reads existing <code>mkdocs.yml</code> configurations directly.</li>
+<li><strong>Zensical:</strong> A modern MIT-licensed Rust static documentation generator built by Martin Donath and the Material for MkDocs team (first released November 2025; its 0.1 line entered beta in November 2026) that reads existing <code>mkdocs.yml</code> configurations directly.</li>
 </ul>
 <hr>
 <h2 class="part-header" id="appendix-c-where-to-learn-more">Appendix C: Where to Learn More</h2>
