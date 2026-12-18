@@ -512,7 +512,13 @@ Most weak READMEs fail in one of two opposite ways. Either they are three lazy l
 > **The "Clean Room" Quickstart Test:** Before you tag a release, open `/tmp/clean-test` (or a fresh Docker container) and copy-paste *only* the commands printed in your own README. Every hidden prerequisite you forgot — a missing `mkdir`, an unmentioned `PATH` export, a renamed config file — will fail immediately in front of your eyes instead of in front of your users.
 
 > **Try It Yourself (4 mins):** Audit these three lines from a real-style broken README and identify the **three** distinct defects that will stall a new user:
-> *"## Setup — Make sure you have the usual Node/Python toolchain installed, then clone the repo and run `$ ./scripts/dev.sh` with the environment variables from Slack. Once it boots, everything should just work!"* *Answer in Appendix D.*
+> ```text
+> Make sure you have the usual Node/Python toolchain installed.
+> Clone the repo and run $ ./scripts/dev.sh with the environment variables from Slack.
+> Once it boots, everything should just work!
+> ```
+>
+> *Answer in Appendix D.*
 
 ---
 
