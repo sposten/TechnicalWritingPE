@@ -1129,8 +1129,12 @@ Google.We = OFF
 <p><strong>The "Clean Room" Quickstart Test:</strong> Before you tag a release, open <code>/tmp/clean-test</code> (or a fresh Docker container) and copy-paste <em>only</em> the commands printed in your own README. Every hidden prerequisite you forgot — a missing <code>mkdir</code>, an unmentioned <code>PATH</code> export, a renamed config file — will fail immediately in front of your eyes instead of in front of your users.</p>
 </div>
 <div class="callout try">
-<p><strong>Try It Yourself (4 mins):</strong> Audit these three lines from a real-style broken README and identify the <strong>three</strong> distinct defects that will stall a new user:
-<em>"## Setup — Make sure you have the usual Node/Python toolchain installed, then clone the repo and run <code>$ ./scripts/dev.sh</code> with the environment variables from Slack. Once it boots, everything should just work!"</em> <em>Answer in Appendix D.</em></p>
+<p><strong>Try It Yourself (4 mins):</strong> Audit these three lines from a real-style broken README and identify the <strong>three</strong> distinct defects that will stall a new user:</p>
+<pre><code class="language-text">Make sure you have the usual Node/Python toolchain installed.
+Clone the repo and run $ ./scripts/dev.sh with the environment variables from Slack.
+Once it boots, everything should just work!
+</code></pre>
+<p><em>Answer in Appendix D.</em></p>
 </div>
 <hr>
 <h3 id="14-changelogs-contributing-guides-commit-messages-and-prs">14. Changelogs, Contributing Guides, Commit Messages, and PRs</h3>
